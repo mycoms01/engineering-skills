@@ -1,0 +1,2 @@
+# Recovery
+Load installed orchestration skill. Verify explicit run identity and old coordinator stopped; if not, BLOCKED. Read all run records and event tail. Inspect actual Orca dispatches and Git state. Reconcile intents without replay. Preserve approval hash, decisions and retry counters. Resume first verified incomplete action. Report in Thai. Never reset global state or assume Bot memory implies native run attachment. In runtime mode acquire guarded generation before mutation; manual mode has no hard lock. Stop on ambiguous external effects.
